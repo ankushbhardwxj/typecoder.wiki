@@ -53,4 +53,6 @@ Model
 }
 ```
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cb01b7d4-1aa4-45c7-8965-a465f29edbef/35.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cb01b7d4-1aa4-45c7-8965-a465f29edbef/35.png)
+The typing cost analysis should look as follows:
+
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cb01b7d4-1aa4-45c7-8965-a465f29edbef/35.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/cb01b7d4-1aa4-45c7-8965-a465f29edbef/35.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201113%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201113T170539Z&X-Amz-Expires=86400&X-Amz-Signature=dcb6c931f4c4fe7cd24416dfe90db3eef5e2afb6e9c427a5961ec3dfbcf4e6bc&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%2235.png%22)
